@@ -14,6 +14,17 @@ Solvix is a MERN stack-based complaint management platform that allows users to 
 - View dashboard statistics for total, pending, in-progress, and resolved complaints.
 - Form validation and API error handling.
 
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### New Complaint
+![New Complaint](screenshots/new-complaint.png)
+
+### Track Complaint
+![Track Complaint](screenshots/track-complaint.png)
+
 ## Technology Stack
 
 | Layer | Technology |
