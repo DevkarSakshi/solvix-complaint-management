@@ -143,6 +143,7 @@ CodeZero AI IDE by Frigga Labs was used during development for the following act
 
 1. **Project Analysis:** Requested a review of the frontend, backend APIs, MongoDB integration, validation, error handling, and user interface.
 2. **Project Structure Inspection:** Used CodeZero to inspect the frontend and backend structure, MongoDB connection configuration, and potentially missing files.
+3. **Code Graph:** Connected the Solvix repository to CodeZero and successfully generated a visual graph of the codebase.
 
 The suggestions were treated as development assistance. The application's core workflows were independently verified through manual testing.
 
